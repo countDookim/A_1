@@ -1,0 +1,9 @@
+{
+    "makefile.launchConfigurations": [
+        {
+            "cwd": "/home/countdookim/Programming/Ex1/Ex1/A_1/Debug_code",
+            "binaryPath": "/home/countdookim/Programming/Ex1/Ex1/A_1/Debug_code/program",
+            "binaryArgs": []
+        }
+    ]
+}
